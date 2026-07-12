@@ -1,2 +1,14 @@
-.DS_Store
+# Claude Code
 .claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Node (если будет сборка)
+node_modules/
